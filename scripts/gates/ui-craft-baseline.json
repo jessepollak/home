@@ -1,0 +1,50 @@
+{
+  "files": {
+    "apps/web/app/dev/ui/page.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/home/explorations/muted-foreground.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/invest/asset-detail-screen.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/invest/explorations/asset-sheet.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/operator/brand-settings-form.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/operator/fee-settings-form.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/client/operator/operator-revenue.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/components/explorations/illustrations/illustrations.stories.tsx": {
+      "require-dynamic-viewport-height": 2
+    },
+    "apps/web/components/home-mark.module.css": {
+      "css-no-zero-scale": 1,
+      "css-require-hover-media": 5
+    },
+    "apps/web/components/ui/empty.tsx": {
+      "require-arbitrary-hover-media": 1
+    },
+    "apps/web/components/ui/field.tsx": {
+      "require-arbitrary-hover-media": 1
+    },
+    "apps/web/components/ui/item.tsx": {
+      "require-arbitrary-hover-media": 1
+    },
+    "apps/web/stories/explorations/destructive-contrast.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/stories/journeys/invest-asset-decision.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    },
+    "apps/web/stories/journeys/invest-asset-detail.stories.tsx": {
+      "require-dynamic-viewport-height": 1
+    }
+  }
+}

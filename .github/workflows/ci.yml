@@ -29,6 +29,9 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Reject dev-only scaffolding
+        run: if git grep -q -F 'DEV-ONLY-''DO-NOT-COMMIT' 2>/dev/null; then printf '%s\n' 'Dev-only scaffolding marker found.' >&2; exit 1; else status=$?; if [ "$status" -ne 1 ]; then printf '%s\n' 'Unable to scan for dev-only scaffolding.' >&2; exit "$status"; fi; fi
+
       - name: Setup Node.js
         uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
         with:
